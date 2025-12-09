@@ -1,0 +1,70 @@
+/* --- ESTILOS GENERALES --- */
+body {
+    font-family: sans-serif;
+    background-color: #f8f9fa;
+    margin: 0;
+    padding: 0;
+    color: #333;
+}
+
+/* Contenedor principal para dar márgenes */
+.container {
+    max-width: 900px;
+    margin: 20px auto;
+    padding: 20px;
+}
+
+/* --- ESTILOS PARA LOGIN Y REGISTRO (CENTRADOS) --- */
+.auth-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 80vh; /* Ocupa casi toda la pantalla */
+    flex-direction: column;
+}
+
+.auth-box {
+    background: white;
+    border: 1px solid #ccc;
+    padding: 30px;
+    border-radius: 8px;
+    width: 300px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.auth-box input, .auth-box select {
+    width: 100%; /* Ajuste para que no se salga */
+    box-sizing: border-box; /* Importante para paddings */
+    margin-bottom: 15px;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+
+/* --- BOTONES --- */
+.btn {
+    padding: 10px 15px;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+    text-decoration: none;
+    display: inline-block;
+    text-align: center;
+}
+
+.btn-primary { background: #007bff; color: white; width: 100%; }
+.btn-success { background: #28a745; color: white; }
+.btn-danger { background: #dc3545; color: white; }
+.btn-secondary { background: #6c757d; color: white; }
+
+/* --- TABLAS (PANEL ADMIN) --- */
+table { width: 100%; border-collapse: collapse; margin-top: 20px; background: white; }
+th, td { border: 1px solid #dee2e6; padding: 12px; text-align: left; }
+th { background-color: #343a40; color: white; }
+tr:nth-child(even) { background-color: #f2f2f2; }
+
+/* --- UTILIDADES --- */
+.text-center { text-align: center; }
+.alert-green { color: green; font-weight: bold; margin-bottom: 10px; }
+.alert-red { color: red; font-weight: bold; margin-bottom: 10px; }
+.header-panel { display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px; }
